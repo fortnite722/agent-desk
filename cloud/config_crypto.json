@@ -1,7 +1,7 @@
 {
  "_note": "Cloud overrides for the crypto desk. The weekly improve loop rewrites this file.",
  "timeframe_min": 60,
- "min_confidence": 0.5,
+ "min_confidence": 0.6,
  "min_edge_multiple": 1.5,
  "starting_cash": 100.0,
  "max_hold_bars": 24,
@@ -13,5 +13,9 @@
   "DOGE/USD",
   "AVAX/USD",
   "LINK/USD"
- ]
+ ],
+ "stop_atr": 1.0,
+ "tp1_r": 1.0,
+ "trail_atr": 0.8,
+ "_last_improve": "2026-11-29T23:27:56.763552+00:00"
 }
