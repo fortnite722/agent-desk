@@ -1,0 +1,1 @@
+{"name": "reversion", "cash": 100.0, "fee": 0.0, "slip": 0.0005, "start_cash": 100.0, "positions": {}, "trades": [], "events": [], "equity_log": [["2026-12-03T20:19:03.701676+00:00", 100.0]], "last_px": {"SPY": 738.61, "QQQ": 672.25, "IWM": 276.445}, "fees_paid": 0.0, "seen_day": "2026-12-03"}
