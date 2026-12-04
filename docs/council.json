@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:48:42.151587+00:00",
+ "updated": "2026-12-04T02:01:41.020713+00:00",
  "rules": {
   "active": {
    "full_pf": 1.15,
@@ -22,122 +22,58 @@
    "status": "BENCHED",
    "size_mult": 0.0,
    "reasons": [
-    "history: 258 trades, PF 0.19, return -63.3%, max drawdown 63%",
-    "recent 40%: PF 0.19, return -34.1%",
-    "loses money over the full history"
+    "research failed: HTTP Error 429: Too Many Requests"
    ],
-   "evidence": {
-    "full": {
-     "trades": 258,
-     "wins": 89,
-     "win_rate": 0.345,
-     "net": -63.31,
-     "return_pct": -0.6331,
-     "profit_factor": 0.19,
-     "max_drawdown": 0.6331,
-     "fees": 40.23,
-     "equity": 36.69
-    },
-    "recent": {
-     "trades": 109,
-     "wins": 39,
-     "win_rate": 0.358,
-     "net": -34.05,
-     "return_pct": -0.3405,
-     "profit_factor": 0.19,
-     "max_drawdown": 0.3405,
-     "fees": 22.18,
-     "equity": 65.95
-    },
-    "range": [
-     "2025-12-02",
-     "2026-12-02"
-    ],
-    "buy_hold": -0.4589,
-    "live": {
-     "trades": 0
-    }
-   }
+   "evidence": {}
   },
   "turtle": {
    "name": "Turtle Desk",
    "status": "BENCHED",
    "size_mult": 0.0,
    "reasons": [
-    "history: 241 trades, PF 0.66, return -44.9%, max drawdown 50%",
-    "recent 40%: PF 0.49, return -34.1%",
-    "loses money over the full history"
+    "research failed: HTTP Error 429: Too Many Requests"
    ],
-   "evidence": {
-    "full": {
-     "trades": 241,
-     "wins": 55,
-     "win_rate": 0.228,
-     "net": -44.88,
-     "return_pct": -0.4488,
-     "profit_factor": 0.66,
-     "max_drawdown": 0.4953,
-     "fees": 26.05,
-     "equity": 55.12
-    },
-    "recent": {
-     "trades": 116,
-     "wins": 22,
-     "win_rate": 0.19,
-     "net": -34.09,
-     "return_pct": -0.3409,
-     "profit_factor": 0.49,
-     "max_drawdown": 0.3768,
-     "fees": 13.57,
-     "equity": 65.91
-    },
-    "range": [
-     "2024-12-02",
-     "2026-12-02"
-    ],
-    "buy_hold": -0.6113,
-    "live": {
-     "trades": 0
-    }
-   }
+   "evidence": {}
   },
   "reversion": {
    "name": "Reversion Desk",
    "status": "ACTIVE",
    "size_mult": 1.0,
    "reasons": [
-    "history: 225 trades, PF 1.52, return +23.2%, max drawdown 15%",
-    "recent 40%: PF 2.49, return +25.1%"
+    "history: 151 trades, PF 2.36, return +30.6%, max drawdown 6%",
+    "recent 40%: PF 3.48, return +24.8%"
    ],
    "evidence": {
     "full": {
-     "trades": 225,
-     "wins": 153,
-     "win_rate": 0.68,
-     "net": 23.17,
-     "return_pct": 0.2317,
-     "profit_factor": 1.52,
-     "max_drawdown": 0.1477,
+     "trades": 151,
+     "wins": 111,
+     "win_rate": 0.735,
+     "net": 30.62,
+     "return_pct": 0.3062,
+     "profit_factor": 2.36,
+     "max_drawdown": 0.0589,
      "fees": 0.0,
-     "equity": 123.17
+     "equity": 130.62
     },
     "recent": {
-     "trades": 123,
-     "wins": 88,
-     "win_rate": 0.715,
-     "net": 25.05,
-     "return_pct": 0.2505,
-     "profit_factor": 2.49,
+     "trades": 91,
+     "wins": 72,
+     "win_rate": 0.791,
+     "net": 24.83,
+     "return_pct": 0.2483,
+     "profit_factor": 3.48,
      "max_drawdown": 0.0423,
      "fees": 0.0,
-     "equity": 125.05
+     "equity": 124.83
     },
     "range": [
-     "2016-12-05",
-     "2026-12-02"
+     "2018-11-01",
+     "2026-12-03"
     ],
-    "buy_hold": 3.1299,
-    "live": null
+    "buy_hold": 1.591,
+    "live": {
+     "trades": 0
+    }
    }
   },
   "options": {
