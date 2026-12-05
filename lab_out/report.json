@@ -4,12 +4,12 @@
  "train_days": 298,
  "test_days": 200,
  "date_range": [
-  "2024-12-09",
-  "2026-12-03"
+  "2024-12-10",
+  "2026-12-04"
  ],
  "variants": 4320,
- "trades_simulated": 10900433,
- "runtime_s": 106,
+ "trades_simulated": 10902678,
+ "runtime_s": 111,
  "train_pass_rate": 0.0,
  "control_train_pass_rate": 0.0,
  "survivor_rate": 0.0,
@@ -25,19 +25,19 @@
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -1.01
+   "best_train_t": -1.04
   },
   "ema50_cross": {
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -2.74
+   "best_train_t": -2.84
   },
   "ema9_21": {
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -2.5
+   "best_train_t": -2.61
   },
   "orb5": {
    "variants": 540,
@@ -54,14 +54,14 @@
   "orb30": {
    "variants": 540,
    "train_pos": 8,
-   "test_pos": 30,
+   "test_pos": 32,
    "best_train_t": 0.13
   },
   "vwap_bounce": {
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -1.11
+   "best_train_t": -1.06
   },
   "rsi_fade": {
    "variants": 540,
