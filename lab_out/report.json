@@ -4,12 +4,12 @@
  "train_days": 297,
  "test_days": 199,
  "date_range": [
-  "2024-12-13",
-  "2026-12-07"
+  "2024-12-16",
+  "2026-12-08"
  ],
  "variants": 4320,
- "trades_simulated": 10854718,
- "runtime_s": 81,
+ "trades_simulated": 10846710,
+ "runtime_s": 79,
  "train_pass_rate": 0.0,
  "control_train_pass_rate": 0.0,
  "survivor_rate": 0.0,
@@ -31,13 +31,13 @@
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -2.79
+   "best_train_t": -2.59
   },
   "ema9_21": {
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -2.49
+   "best_train_t": -2.64
   },
   "orb5": {
    "variants": 540,
@@ -61,7 +61,7 @@
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -1.15
+   "best_train_t": -1.16
   },
   "rsi_fade": {
    "variants": 540,
