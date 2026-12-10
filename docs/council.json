@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:49:59.423865+00:00",
+ "updated": "2026-12-10T15:28:15.699575+00:00",
  "rules": {
   "active": {
    "full_pf": 1.15,
@@ -22,21 +22,21 @@
    "status": "BENCHED",
    "size_mult": 0.0,
    "reasons": [
-    "history: 252 trades, PF 0.19, return -61.9%, max drawdown 62%",
+    "history: 251 trades, PF 0.2, return -61.6%, max drawdown 62%",
     "recent 40%: PF 0.2, return -33.4%",
     "loses money over the full history"
    ],
    "evidence": {
     "full": {
-     "trades": 252,
+     "trades": 251,
      "wins": 89,
-     "win_rate": 0.353,
-     "net": -61.87,
-     "return_pct": -0.6187,
-     "profit_factor": 0.19,
-     "max_drawdown": 0.62,
-     "fees": 40.07,
-     "equity": 38.13
+     "win_rate": 0.355,
+     "net": -61.59,
+     "return_pct": -0.6159,
+     "profit_factor": 0.2,
+     "max_drawdown": 0.6171,
+     "fees": 40.12,
+     "equity": 38.41
     },
     "recent": {
      "trades": 109,
@@ -50,10 +50,10 @@
      "equity": 66.56
     },
     "range": [
-     "2025-12-09",
-     "2026-12-09"
+     "2025-12-10",
+     "2026-12-10"
     ],
-    "buy_hold": -0.5337,
+    "buy_hold": -0.5641,
     "live": {
      "trades": 0
     }
@@ -64,7 +64,7 @@
    "status": "BENCHED",
    "size_mult": 0.0,
    "reasons": [
-    "history: 241 trades, PF 0.66, return -45.2%, max drawdown 50%",
+    "history: 241 trades, PF 0.66, return -44.9%, max drawdown 50%",
     "recent 40%: PF 0.46, return -35.2%",
     "loses money over the full history"
    ],
@@ -73,12 +73,12 @@
      "trades": 241,
      "wins": 55,
      "win_rate": 0.228,
-     "net": -45.16,
-     "return_pct": -0.4516,
+     "net": -44.86,
+     "return_pct": -0.4486,
      "profit_factor": 0.66,
      "max_drawdown": 0.502,
-     "fees": 26.29,
-     "equity": 54.84
+     "fees": 26.36,
+     "equity": 55.14
     },
     "recent": {
      "trades": 111,
@@ -92,10 +92,10 @@
      "equity": 64.78
     },
     "range": [
-     "2024-12-09",
-     "2026-12-09"
+     "2024-12-10",
+     "2026-12-10"
     ],
-    "buy_hold": -0.6516,
+    "buy_hold": -0.6418,
     "live": {
      "trades": 0
     }
@@ -133,10 +133,10 @@
      "equity": 125.05
     },
     "range": [
-     "2016-12-12",
-     "2026-12-08"
+     "2016-12-13",
+     "2026-12-10"
     ],
-    "buy_hold": 2.9458,
+    "buy_hold": 2.872,
     "live": {
      "trades": 0
     }
