@@ -4,12 +4,12 @@
  "train_days": 298,
  "test_days": 199,
  "date_range": [
-  "2024-12-16",
-  "2026-12-09"
+  "2024-12-17",
+  "2026-12-10"
  ],
  "variants": 4320,
- "trades_simulated": 10871724,
- "runtime_s": 76,
+ "trades_simulated": 10866529,
+ "runtime_s": 82,
  "train_pass_rate": 0.0,
  "control_train_pass_rate": 0.0,
  "survivor_rate": 0.0,
@@ -61,7 +61,7 @@
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -1.17
+   "best_train_t": -1.05
   },
   "rsi_fade": {
    "variants": 540,
