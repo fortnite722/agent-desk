@@ -1,15 +1,15 @@
 {
  "source": "alpaca",
- "days": 497,
+ "days": 498,
  "train_days": 298,
- "test_days": 199,
+ "test_days": 200,
  "date_range": [
   "2024-12-17",
-  "2026-12-10"
+  "2026-12-11"
  ],
  "variants": 4320,
- "trades_simulated": 10866529,
- "runtime_s": 82,
+ "trades_simulated": 10900011,
+ "runtime_s": 118,
  "train_pass_rate": 0.0,
  "control_train_pass_rate": 0.0,
  "survivor_rate": 0.0,
@@ -25,7 +25,7 @@
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -0.95
+   "best_train_t": -0.88
   },
   "ema50_cross": {
    "variants": 540,
@@ -61,7 +61,7 @@
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -1.05
+   "best_train_t": -1.01
   },
   "rsi_fade": {
    "variants": 540,
