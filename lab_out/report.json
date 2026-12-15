@@ -1,15 +1,15 @@
 {
  "source": "alpaca",
- "days": 498,
- "train_days": 298,
- "test_days": 200,
+ "days": 496,
+ "train_days": 297,
+ "test_days": 199,
  "date_range": [
-  "2024-12-17",
-  "2026-12-11"
+  "2024-12-23",
+  "2026-12-15"
  ],
  "variants": 4320,
- "trades_simulated": 10900011,
- "runtime_s": 118,
+ "trades_simulated": 10860310,
+ "runtime_s": 82,
  "train_pass_rate": 0.0,
  "control_train_pass_rate": 0.0,
  "survivor_rate": 0.0,
@@ -25,43 +25,43 @@
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -0.88
+   "best_train_t": -0.94
   },
   "ema50_cross": {
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -2.59
+   "best_train_t": -2.72
   },
   "ema9_21": {
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -2.67
+   "best_train_t": -2.83
   },
   "orb5": {
    "variants": 540,
    "train_pos": 8,
-   "test_pos": 0,
+   "test_pos": 8,
    "best_train_t": -0.42
   },
   "orb15": {
    "variants": 540,
-   "train_pos": 8,
-   "test_pos": 0,
-   "best_train_t": 0.01
+   "train_pos": 0,
+   "test_pos": 8,
+   "best_train_t": -0.4
   },
   "orb30": {
    "variants": 540,
-   "train_pos": 8,
-   "test_pos": 30,
-   "best_train_t": 0.13
+   "train_pos": 2,
+   "test_pos": 48,
+   "best_train_t": -0.26
   },
   "vwap_bounce": {
    "variants": 540,
    "train_pos": 0,
    "test_pos": 0,
-   "best_train_t": -1.01
+   "best_train_t": -0.96
   },
   "rsi_fade": {
    "variants": 540,
