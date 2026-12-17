@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:22:22.195639+00:00",
+ "updated": "2026-12-17T07:20:29.076869+00:00",
  "rules": {
   "active": {
    "full_pf": 1.15,
@@ -22,27 +22,125 @@
    "status": "BENCHED",
    "size_mult": 0.0,
    "reasons": [
-    "research failed: HTTP Error 429: Too Many Requests"
+    "history: 254 trades, PF 0.21, return -60.8%, max drawdown 61%",
+    "recent 40%: PF 0.2, return -33.1%",
+    "loses money over the full history"
    ],
-   "evidence": {}
+   "evidence": {
+    "full": {
+     "trades": 254,
+     "wins": 93,
+     "win_rate": 0.366,
+     "net": -60.75,
+     "return_pct": -0.6075,
+     "profit_factor": 0.21,
+     "max_drawdown": 0.611,
+     "fees": 41.58,
+     "equity": 39.25
+    },
+    "recent": {
+     "trades": 110,
+     "wins": 41,
+     "win_rate": 0.373,
+     "net": -33.12,
+     "return_pct": -0.3312,
+     "profit_factor": 0.2,
+     "max_drawdown": 0.3341,
+     "fees": 22.54,
+     "equity": 66.88
+    },
+    "range": [
+     "2025-12-17",
+     "2026-12-17"
+    ],
+    "buy_hold": -0.5233,
+    "live": {
+     "trades": 0
+    }
+   }
   },
   "turtle": {
    "name": "Turtle Desk",
    "status": "BENCHED",
    "size_mult": 0.0,
    "reasons": [
-    "research failed: HTTP Error 429: Too Many Requests"
+    "history: 242 trades, PF 0.64, return -47.5%, max drawdown 52%",
+    "recent 40%: PF 0.46, return -35.6%",
+    "loses money over the full history"
    ],
-   "evidence": {}
+   "evidence": {
+    "full": {
+     "trades": 242,
+     "wins": 54,
+     "win_rate": 0.223,
+     "net": -47.49,
+     "return_pct": -0.4749,
+     "profit_factor": 0.64,
+     "max_drawdown": 0.5178,
+     "fees": 26.02,
+     "equity": 52.51
+    },
+    "recent": {
+     "trades": 107,
+     "wins": 17,
+     "win_rate": 0.159,
+     "net": -35.65,
+     "return_pct": -0.3565,
+     "profit_factor": 0.46,
+     "max_drawdown": 0.3611,
+     "fees": 12.23,
+     "equity": 64.35
+    },
+    "range": [
+     "2024-12-17",
+     "2026-12-17"
+    ],
+    "buy_hold": -0.6805,
+    "live": {
+     "trades": 0
+    }
+   }
   },
   "reversion": {
    "name": "Reversion Desk",
-   "status": "BENCHED",
-   "size_mult": 0.0,
+   "status": "ACTIVE",
+   "size_mult": 1.0,
    "reasons": [
-    "research failed: HTTP Error 429: Too Many Requests"
+    "history: 224 trades, PF 1.52, return +23.2%, max drawdown 15%",
+    "recent 40%: PF 2.49, return +25.1%"
    ],
-   "evidence": {}
+   "evidence": {
+    "full": {
+     "trades": 224,
+     "wins": 153,
+     "win_rate": 0.683,
+     "net": 23.22,
+     "return_pct": 0.2322,
+     "profit_factor": 1.52,
+     "max_drawdown": 0.1477,
+     "fees": 0.0,
+     "equity": 123.22
+    },
+    "recent": {
+     "trades": 123,
+     "wins": 88,
+     "win_rate": 0.715,
+     "net": 25.05,
+     "return_pct": 0.2505,
+     "profit_factor": 2.49,
+     "max_drawdown": 0.0423,
+     "fees": 0.0,
+     "equity": 125.05
+    },
+    "range": [
+     "2016-12-20",
+     "2026-12-16"
+    ],
+    "buy_hold": 2.7903,
+    "live": {
+     "trades": 0
+    }
+   }
   },
   "options": {
    "name": "QQQ 0DTE Desk",
@@ -59,5 +157,5 @@
    }
   }
  },
- "summary": "Every strategy is benched. The firm is in cash until something proves itself."
+ "summary": "1 of 4 strategies cleared to trade"
 }
