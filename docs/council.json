@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:17:07.933175+00:00",
+ "updated": "2026-12-24T07:29:20.339927+00:00",
  "rules": {
   "active": {
    "full_pf": 1.15,
@@ -22,38 +22,38 @@
    "status": "BENCHED",
    "size_mult": 0.0,
    "reasons": [
-    "history: 260 trades, PF 0.21, return -62.2%, max drawdown 63%",
-    "recent 40%: PF 0.23, return -34.0%",
+    "history: 263 trades, PF 0.21, return -62.4%, max drawdown 63%",
+    "recent 40%: PF 0.22, return -34.9%",
     "loses money over the full history"
    ],
    "evidence": {
     "full": {
-     "trades": 260,
-     "wins": 93,
-     "win_rate": 0.358,
-     "net": -62.16,
-     "return_pct": -0.6216,
+     "trades": 263,
+     "wins": 94,
+     "win_rate": 0.357,
+     "net": -62.38,
+     "return_pct": -0.6238,
      "profit_factor": 0.21,
-     "max_drawdown": 0.6293,
-     "fees": 41.21,
-     "equity": 37.84
+     "max_drawdown": 0.6265,
+     "fees": 41.67,
+     "equity": 37.62
     },
     "recent": {
-     "trades": 117,
-     "wins": 44,
-     "win_rate": 0.376,
-     "net": -33.96,
-     "return_pct": -0.3396,
-     "profit_factor": 0.23,
+     "trades": 121,
+     "wins": 45,
+     "win_rate": 0.372,
+     "net": -34.87,
+     "return_pct": -0.3487,
+     "profit_factor": 0.22,
      "max_drawdown": 0.3561,
-     "fees": 23.8,
-     "equity": 66.04
+     "fees": 24.45,
+     "equity": 65.13
     },
     "range": [
-     "2025-12-23",
-     "2026-12-23"
+     "2025-12-24",
+     "2026-12-24"
     ],
-    "buy_hold": -0.5007,
+    "buy_hold": -0.4834,
     "live": {
      "trades": 0
     }
@@ -64,8 +64,8 @@
    "status": "BENCHED",
    "size_mult": 0.0,
    "reasons": [
-    "history: 244 trades, PF 0.63, return -49.4%, max drawdown 53%",
-    "recent 40%: PF 0.45, return -37.5%",
+    "history: 244 trades, PF 0.63, return -49.3%, max drawdown 53%",
+    "recent 40%: PF 0.45, return -37.4%",
     "loses money over the full history"
    ],
    "evidence": {
@@ -73,29 +73,29 @@
      "trades": 244,
      "wins": 52,
      "win_rate": 0.213,
-     "net": -49.39,
-     "return_pct": -0.4939,
+     "net": -49.34,
+     "return_pct": -0.4934,
      "profit_factor": 0.63,
-     "max_drawdown": 0.5315,
+     "max_drawdown": 0.5335,
      "fees": 25.74,
-     "equity": 50.61
+     "equity": 50.66
     },
     "recent": {
      "trades": 112,
      "wins": 17,
      "win_rate": 0.152,
-     "net": -37.48,
-     "return_pct": -0.3748,
+     "net": -37.42,
+     "return_pct": -0.3742,
      "profit_factor": 0.45,
-     "max_drawdown": 0.3792,
+     "max_drawdown": 0.3819,
      "fees": 12.57,
-     "equity": 62.52
+     "equity": 62.58
     },
     "range": [
-     "2024-12-23",
-     "2026-12-23"
+     "2024-12-24",
+     "2026-12-24"
     ],
-    "buy_hold": -0.6261,
+    "buy_hold": -0.6265,
     "live": {
      "trades": 0
     }
@@ -134,9 +134,9 @@
     },
     "range": [
      "2016-12-27",
-     "2026-12-22"
+     "2026-12-23"
     ],
-    "buy_hold": 2.9621,
+    "buy_hold": 2.9991,
     "live": {
      "trades": 0
     }
